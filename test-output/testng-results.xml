@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Suggession Class Example]]>
+    </line>
+    <line>
+      <![CDATA[Suggession Class Example]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-06-27T03:55:36 GMT-07:00" name="Suite" finished-at="2026-06-27T03:56:53 GMT-07:00" duration-ms="77398">
+    <groups>
+    </groups>
+    <test started-at="2026-06-27T03:55:36 GMT-07:00" name="edgetest" finished-at="2026-06-27T03:56:53 GMT-07:00" duration-ms="76867">
+      <class name="seleniumreort.Testng2">
+        <test-method is-config="true" signature="openBrowser(java.lang.String)[pri:0, instance:seleniumreort.Testng2@515aebb0]" started-at="2026-06-27T03:55:36 GMT-07:00" name="openBrowser" finished-at="2026-06-27T03:55:49 GMT-07:00" duration-ms="12987" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="openwindow()[pri:0, instance:seleniumreort.Testng2@515aebb0]" started-at="2026-06-27T03:55:49 GMT-07:00" name="openwindow" finished-at="2026-06-27T03:55:50 GMT-07:00" duration-ms="752" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openwindow -->
+        <test-method signature="multiplewindows()[pri:0, instance:seleniumreort.Testng2@515aebb0]" started-at="2026-06-27T03:55:50 GMT-07:00" name="multiplewindows" finished-at="2026-06-27T03:56:44 GMT-07:00" duration-ms="54172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- multiplewindows -->
+        <test-method is-config="true" signature="close()[pri:0, instance:seleniumreort.Testng2@515aebb0]" started-at="2026-06-27T03:56:44 GMT-07:00" name="close" finished-at="2026-06-27T03:56:48 GMT-07:00" duration-ms="4468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="action1()[pri:0, instance:seleniumreort.Testng2@515aebb0]" started-at="2026-06-27T03:56:48 GMT-07:00" name="action1" finished-at="2026-06-27T03:56:53 GMT-07:00" duration-ms="4330" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Suggession Class Example]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- action1 -->
+      </class> <!-- seleniumreort.Testng2 -->
+    </test> <!-- edgetest -->
+    <test started-at="2026-06-27T03:55:36 GMT-07:00" name="chrometest" finished-at="2026-06-27T03:56:53 GMT-07:00" duration-ms="77398">
+      <class name="seleniumreort.Testng1">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:seleniumreort.Testng1@1ab3a8c8]" started-at="2026-06-27T03:55:36 GMT-07:00" name="openBrowser" finished-at="2026-06-27T03:55:50 GMT-07:00" duration-ms="14300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="openwindow()[pri:0, instance:seleniumreort.Testng1@1ab3a8c8]" started-at="2026-06-27T03:55:50 GMT-07:00" name="openwindow" finished-at="2026-06-27T03:55:51 GMT-07:00" duration-ms="800" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openwindow -->
+        <test-method signature="multiplewindows()[pri:0, instance:seleniumreort.Testng1@1ab3a8c8]" started-at="2026-06-27T03:55:51 GMT-07:00" name="multiplewindows" finished-at="2026-06-27T03:56:21 GMT-07:00" duration-ms="30175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- multiplewindows -->
+        <test-method is-config="true" signature="close()[pri:0, instance:seleniumreort.Testng1@1ab3a8c8]" started-at="2026-06-27T03:56:21 GMT-07:00" name="close" finished-at="2026-06-27T03:56:31 GMT-07:00" duration-ms="10068" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="action1()[pri:0, instance:seleniumreort.Testng1@1ab3a8c8]" started-at="2026-06-27T03:56:32 GMT-07:00" name="action1" finished-at="2026-06-27T03:56:53 GMT-07:00" duration-ms="21680" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Suggession Class Example]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- action1 -->
+      </class> <!-- seleniumreort.Testng1 -->
+    </test> <!-- chrometest -->
+  </suite> <!-- Suite -->
+</testng-results>
